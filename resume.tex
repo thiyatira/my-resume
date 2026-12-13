@@ -16,10 +16,9 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{fontawesome5}
-\input{glyphtounicode}
 
 % Ensure PDF is machine readable / ATS parsable
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode\input{glyphtounicode}\pdfgentounicode=1\fi
 
 % Page Margins
 \addtolength{\oddsidemargin}{-0.55in}
@@ -84,14 +83,14 @@
 
 %-----------SUMMARY-----------
 \section{Summary}
-\small{Motivated and detail-oriented Computer Science undergraduate at SRM Institute of Science and Technology with a strong academic record (\textbf{CGPA 9.46}). Passionate about research, problem solving, and creative design. Seeking an internship opportunity to apply technical and creative skills, learn from industry experience, and contribute to meaningful projects.}
+\small{Second-year CSE undergraduate at SRMIST (\textbf{CGPA 9.46}) with hands-on work in deep learning and explainable AI, computer vision, systems and full-stack development. Seeking a summer research internship.}
 
 %-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
       {SRM Institute of Science and Technology (SRMIST)}{Kattankulathur, Chennai}
-      {B.Tech in Computer Science \& Engineering \textbf{(CGPA: 9.46)}}{2025 -- 2029}
+      {B.Tech in Computer Science \& Engineering \textbf{(CGPA: 9.46)} --- Coursework: DSA, Cloud Computing}{2025 -- 2029}
     \resumeSubheading
       {Green Park International Sr. Sec. School}{Namakkal, India}
       {Higher Secondary (Class XII) --- \textbf{88.4\%}}{2025}
@@ -100,70 +99,73 @@
       {Secondary (Class X) --- \textbf{90\%}}{2023}
   \resumeSubHeadingListEnd
 
-%------RELEVANT COURSEWORK-------
-\section{Relevant Coursework}
-\begin{itemize}[leftmargin=0.15in, label=\raisebox{0.15ex}{\tiny$\bullet$}, itemsep=1pt]
-    \small{\item Programming Fundamentals \ $|$ \ Data Structures and Algorithms \ $|$ \ Cloud Computing}
-\end{itemize}
-
 %-----------SKILLS-----------
 \section{Technical \& Creative Skills}
  \begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt]
     \small{\item{
-     \textbf{Programming:}{ C, C++, Python} \\
-     \textbf{Web Basics:}{ HTML, CSS} \\
-     \textbf{Design \& Media:}{ Graphic Designing, Video Editing, Digital Drawing} \\
-     \textbf{Tools:}{ Canva, VS Code, Git \& GitHub} \\
-     \textbf{Soft Skills:}{ Research, Analytical Thinking, Creativity, Communication}
+     \textbf{Programming:}{ C, C++, Python, Java, TypeScript, JavaScript, ARM32 Assembly, SQL} \\
+     \textbf{ML \& Vision:}{ TensorFlow/Keras, scikit-learn, OpenCV, MediaPipe, NumPy, Matplotlib} \\
+     \textbf{Web \& Databases:}{ React, Next.js, Tailwind CSS, HTML, CSS, MySQL, JDBC} \\
+     \textbf{Tools \& Design:}{ Git \& GitHub, VS Code, Vercel, Canva, Graphic Design, Video Editing}
     }}
  \end{itemize}
-
-%-----------ACHIEVEMENTS & COMPETITIONS-----------
-\section{Achievements \& Competitions}
-    \resumeSubHeadingListStart
-        \resumeItemListStart
-            \resumeItem{Qualified for the Semi-Finals of \textbf{Flipkart GRIDs 8.0} out of 200,000+ participants nationwide.}
-            \resumeItem{Participated in \textbf{Resonate 2.0}, a 25-hour offline hackathon organized by Microsoft Student Ambassadors SRM, building and pitching solutions in the Agentic AI track (Apr 2026).}
-            \resumeItem{Secured 'O' (Outstanding) grade --- the highest academic grade --- in 4 core first-year engineering subjects at SRMIST.}
-        \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-%-----------WORKSHOPS & CERTIFICATIONS-----------
-\section{Workshops \& Certifications}
-    \resumeSubHeadingListStart
-        \resumeItemListStart
-            \resumeItem{Completed an intensive 2-day hands-on \textbf{Generative AI Workshop} on Large Language Models (LLMs) and Agentic AI architectures at \textbf{IIT Madras Research Park}, organized by Techobytes Technologies (Jul 2026).}
-        \resumeItemListEnd
-    \resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------
 \section{Projects}
 \vspace{-4pt}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{SRM PYQ --- Exam Question Bank Platform} $|$ \emph{Next.js 15, TypeScript, React 19, Tailwind, KaTeX}}{\href{https://srm-pyq.vercel.app/}{\underline{srm-pyq.vercel.app}}}
+          {\textbf{Leaf Disease Classification with Explainable AI} $|$ \emph{Python, TensorFlow/Keras, OpenCV}}{\href{https://github.com/thiyatira/Leaf-Disease-CNN}{\underline{GitHub}}}
           \resumeItemListStart
-            \resumeItem{Developed a fast, searchable exam repository adopted by \textbf{100+ active users}, cataloging previous year questions across 12+ core courses.}
-            \resumeItem{Integrated KaTeX for mathematical formula/matrix rendering and PrismJS for multi-language code syntax highlighting.}
-            \resumeItem{Built an instant client-side search and filtering engine to query questions by course code, unit, semester, and keywords with $<$50ms latency.}
+            \resumeItem{Fine-tuned ImageNet-pretrained \textbf{EfficientNetB0} and \textbf{MobileNetV2} on PlantVillage (potato 3-class, tomato 10-class) using a fixed stratified split; raised tomato test accuracy from \textbf{86.7\% to 95.9\%} (macro-F1 0.87 $\rightarrow$ 0.95).}
+            \resumeItem{Implemented \textbf{Grad-CAM} to show where models look (transfer models focus on lesions; exposed a background bias on healthy leaves), and fixed a class-order bug that mislabelled the original model's predictions.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{Little Moments --- Browser Photobooth} $|$ \emph{TypeScript, React, MediaPipe, HTML5 Canvas, Tailwind}}{\href{https://lilmom.vercel.app/}{\underline{lilmom.vercel.app}}}
+          {\textbf{SRM PYQ --- Exam Question Bank Platform} $|$ \emph{Next.js 15, TypeScript, React 19, Tailwind, KaTeX}}{\href{https://srm-pyq.vercel.app/}{\underline{srm-pyq.vercel.app}}}
           \resumeItemListStart
-            \resumeItem{Built a 100\% client-side, privacy-first photobooth supporting front/back camera feeds, 6 real-time filters, and multi-shot strip layouts.}
-            \resumeItem{Integrated Google MediaPipe for on-device palm gesture detection to trigger hands-free countdowns and automated photo capture.}
-            \resumeItem{Leveraged HTML5 Canvas APIs for client-side raster composition and instant PNG downloads with zero server dependencies.}
+            \resumeItem{Searchable previous-year question bank for 12+ courses, used by \textbf{100+ active users}; client-side search and filtering in $<$50ms, with KaTeX/PrismJS rendering.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{AirInk --- Gesture-Controlled Whiteboard} $|$ \emph{Python, OpenCV, MediaPipe, Tkinter, MySQL}}{\href{https://github.com/thiyatira/AirInk}{\underline{GitHub}}}
+          \resumeItemListStart
+            \resumeItem{Webcam whiteboard driven by MediaPipe hand-landmark gestures (draw, pause, undo), with 9 brushes, shapes, 30-step undo and a MySQL-backed gallery.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{OS Interrupt Simulator} $|$ \emph{JavaScript, HTML, CSS}}{\href{https://os-interrupt.vercel.app/}{\underline{os-interrupt.vercel.app}}}
+          \resumeItemListStart
+            \resumeItem{Step-by-step visualisation of keyboard interrupts, timer preemption and divide-by-zero traps across user and kernel mode.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{COA Simulator} $|$ \emph{Python, ARM32 Assembly}}{\href{https://github.com/thiyatira/coa_simulator}{\underline{GitHub}}}
+          \resumeItemListStart
+            \resumeItem{Binary arithmetic, full-adder logic, RAW pipeline data-hazard detection and ARM32 assembly programs.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Database Management Applications} $|$ \emph{Java (JDBC), Python (Tkinter), MySQL}}{\href{https://github.com/thiyatira}{\underline{GitHub}}}
+          \resumeItemListStart
+            \resumeItem{ATM banking system, pharmacy stock manager and carbon-emission tracker with CRUD, search, dashboards and CSV export.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 \vspace{-4pt}
 
+%-----------ACHIEVEMENTS & COMPETITIONS-----------
+\section{Achievements \& Competitions}
+    \resumeItemListStart
+            \resumeItem{Qualified for the Semi-Finals of \textbf{Flipkart GRiD 8.0} out of 200,000+ participants nationwide.}
+            \resumeItem{\textbf{Resonate 2.0}: 25-hour hackathon by Microsoft Student Ambassadors SRM, Agentic AI track (Apr 2026).}
+            \resumeItem{Secured 'O' (Outstanding) grade --- the highest academic grade --- in 4 core first-year engineering subjects at SRMIST.}
+        \resumeItemListEnd
+
+%-----------WORKSHOPS & CERTIFICATIONS-----------
+\section{Workshops \& Certifications}
+    \resumeItemListStart
+            \resumeItem{2-day hands-on \textbf{Generative AI Workshop} on LLMs and Agentic AI architectures at \textbf{IIT Madras Research Park} (Techobytes Technologies, Jul 2026).}
+        \resumeItemListEnd
+
 %-----------EXTRACURRICULAR-----------
 \section{Extracurricular Activities}
-    \resumeSubHeadingListStart
-        \resumeItemListStart
-            \resumeItem{Volunteered 50+ hours with the \textbf{National Service Scheme (NSS)}, organizing community service drives, tree plantation campaigns, and blood donation awareness programs.}
-            \resumeItem{Led on-ground coordination for cleanliness drives and blood donation awareness, collectively engaging 200+ students and local residents.}
+    \resumeItemListStart
+            \resumeItem{Volunteered 50+ hours with the \textbf{National Service Scheme (NSS)}, coordinating cleanliness, tree-plantation and blood-donation drives engaging 200+ students and residents.}
         \resumeItemListEnd
-    \resumeSubHeadingListEnd
 
 \end{document}
